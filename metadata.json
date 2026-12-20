@@ -1,0 +1,6 @@
+{
+  "name": "RoastDesk",
+  "description": "Interactive neighborhood coffee shop and remote-work spot explorer on Google Maps with live crowd meters, Wi-Fi and noise ratings, walking route previews, and a smart coffee matcher.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
